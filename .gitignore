@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+
+# Virtual env
+venv/
+.env
+.env.*
+!*.example
+
+# DeepBlockAI summaries
+project_summary_*.txt
+
+# Logs y datos generados
+*.log
+storage/logs/
+storage/processed/
+storage/raw/
+storage/reports/
+
+# Dashboard JSON (sólo se consumen, no se versionan)
+../deepblockai-dashboard/data/*.json
+../deepblockai-dashboard/data/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
